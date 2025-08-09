@@ -5,7 +5,7 @@
 }
 
 body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    font-family: -apple-system, BlinkMacMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
     background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
     color: #ffffff;
     min-height: 100vh;
@@ -247,6 +247,7 @@ header {
 }
 
 .controls {
+    visibility: hidden;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -340,4 +341,43 @@ header {
         flex-direction: column;
         align-items: center;
     }
+}
+
+.legend-panel {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.legend-panel h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #667eea;
+}
+
+.legend-panel p {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+    color: #a0a0a0;
+}
+
+.legend-color-box {
+    display: inline-block;
+    width: 20px;
+    height: 10px;
+    background: linear-gradient(to right, #ff0000, #00ff00, #0000ff); /* Example gradient */
+    margin-right: 10px;
+    border-radius: 3px;
+}
+
+.legend-sphere {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    margin-right: 10px;
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
 }
