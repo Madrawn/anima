@@ -1,4 +1,4 @@
-import simplify from 'https://cdn.skypack.dev/simplify-js';
+import simplify from './lib/simplify-js.js';
 import { simplificationTolerance } from './constants.js';
 import { updateProgress } from './utils.js';
 

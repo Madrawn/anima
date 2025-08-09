@@ -1,5 +1,5 @@
-import * as THREE from 'three';
-import { MapControls } from 'three/addons/controls/MapControls.js';
+import * as THREE from './lib/three.module.js';
+import { MapControls } from './controls/MapControls.js';
 import { minWeightScale, maxWeightScale, weightScalingExponent } from './constants.js';
 import { generateComponentColor } from './utils.js';
 

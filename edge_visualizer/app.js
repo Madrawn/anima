@@ -1,4 +1,3 @@
-import * as THREE from 'three';
 import { ThreeManager } from './threeSetup.js';
 import { DataProcessor } from './dataProcessor.js';
 import { setupEventListeners } from './eventHandlers.js';

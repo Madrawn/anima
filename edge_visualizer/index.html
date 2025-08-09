@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Edge Visualizer</title>
     <link rel="stylesheet" href="styles.css">
-    <script src="https://d3js.org/d3.v7.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.11.0/proj4.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/pako/2.1.0/pako.min.js"></script>
+    <script src="d3.v7.min.js"></script>
+    <script src="proj4.js"></script>
+    <script src="pako.min.js"></script>
     <script type="importmap">
 {
   "imports": {
-    "three": "https://cdn.jsdelivr.net/npm/three@0.179.1/build/three.module.js",
-    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.179.1/examples/jsm/"
+    "three": "./three.module.js",
+    "three/addons/": "./"
   }
 }
 </script>
@@ -43,7 +43,10 @@
             <h3>Legend</h3>
             <p><span class="legend-color-box"></span> Line colors represent different connected components within the
                 graph.</p>
-            <p><span class="legend-sphere"></span> Spheres represent individual nodes in the graph.</p>
+            <p><span class="legend-sphere"></span> Spheres represent individual nodes in the graph where paths end,
+                start, merge or split.</p>
+            <p>Height is controlled by the "weight" property.</p>
+            <p>Nodes with the same color are connected to each other.</p>
         </div>
         <div id="canvas-container">
         </div>
@@ -80,7 +83,7 @@
 
         </div>
     </div>
-    <script type="module" src="app.js">
+    <script type="module" src="out.js">
 
     </script>
 </body>
